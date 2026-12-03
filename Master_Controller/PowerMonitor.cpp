@@ -234,8 +234,8 @@ void PowerMonitor::process() {
   updateMains();   // decide mains first
   updateState();   // then derive source/charge state from it
 
-  Serial.printf("[PowerMon] %.3fV %d%% | %s | trend:%+.4f\n",
-    _voltage, _percent, isOnUSB() ? "USB" : "Battery", trendV());
+  //Serial.printf("[PowerMon] %.3fV %d%% | %s | trend:%+.4f\n",
+  //  _voltage, _percent, isOnUSB() ? "USB" : "Battery", trendV());
 
   // ── Mains transition alert — pumps cannot run without mains ────────────
   if (_mainsKnownOnce && _mainsOn != _lastMains) {

@@ -26,12 +26,12 @@
 
 // ── Active communication channel — choose ONE ───────────────────────────────
 // Default: SMS.  Switch to MQTT or HTTP via: SET CHANNEL MQTT / SET CHANNEL HTTP
-#define ENABLE_SMS     1    // SMS via modem AT commands (default active channel)
+#define ENABLE_SMS     0    // SMS via modem AT commands (default active channel)
 #define ENABLE_MQTT    0    // MQTT over internet bearer (WiFi or PPPoS)
-#define ENABLE_HTTP    0    // HTTP REST API over internet bearer
+#define ENABLE_HTTP    1    // HTTP REST API over internet bearer
 
 // ── Internet bearer — only needed when ENABLE_MQTT=1 or ENABLE_HTTP=1 ───────
-#define ENABLE_WIFI    0    // WiFi bearer (disabled when SMS is active channel)
+#define ENABLE_WIFI    1    // WiFi bearer (disabled when SMS is active channel)
 #define ENABLE_PPPOS   0    // PPPoS cellular data bearer — MUTUALLY EXCLUSIVE with SMS
 
 // Compile-time enforcement of the SMS / PPPoS mutual-exclusion rule
@@ -257,7 +257,7 @@
 #define LORA_ACK_TIMEOUT_MS 5000
 
 // ========== WiFi Settings ==========
-#define WIFI_SSID               "sekaranfarm"
+#define WIFI_SSID               "navinnetwork"
 #define WIFI_PASS               "welcome123"
 #define WIFI_CONNECT_TIMEOUT_MS 15000
 
